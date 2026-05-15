@@ -22,7 +22,7 @@ public class UserRepository
         conn.Open();
 
         // with the help of @ symbol we can write multiple lines like as
-        // shown below to improve the readablity of the code.
+        // shown below to improve the readablity of the code for sql query.
         
         string query = @"
             INSERT INTO users (name, email, phone)
