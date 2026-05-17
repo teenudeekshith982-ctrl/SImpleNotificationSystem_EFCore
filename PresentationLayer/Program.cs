@@ -155,7 +155,7 @@ public class Program
                         {
                             Message = message,
                             MessageType = "Email",
-                            SentDate = DateTime.Now,
+                            SentDate = DateTime.UtcNow,
                             UserId = user.UserId
                         };
 
@@ -199,7 +199,7 @@ public class Program
                         {
                             Message = message,
                             MessageType = "Sms",
-                            SentDate = DateTime.Now,
+                            SentDate = DateTime.UtcNow,
                             UserId = user.UserId
                         };
 

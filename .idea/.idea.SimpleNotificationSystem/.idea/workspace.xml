@@ -14,9 +14,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1dc361b1-f782-4d84-afca-510eaee05395" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SimpleNotificationSystem/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SimpleNotificationSystem/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/BusinessLayer/UserService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/UserService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DataAccessLayer/NotificationContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.SimpleNotificationSystem/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SimpleNotificationSystem/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.deps.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/bin/Debug/net10.0/BusinessLayer.pdb" afterDir="false" />
@@ -33,21 +32,20 @@
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/BusinessLayer.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/BusinessLayer.csproj.nuget.g.targets" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.AssemblyReference.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/BusinessLayer.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/ref/BusinessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/ref/BusinessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/refint/BusinessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/Debug/net10.0/refint/BusinessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/project.assets.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BusinessLayer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/BusinessLayer/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/DataAccessLayer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/DataAccessLayer.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataAccessLayer/DbConnection.cs" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/NotificationRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/NotificationRepository.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/UserRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/UserRepository.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/bin/Debug/net10.0/DataAccessLayer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/bin/Debug/net10.0/DataAccessLayer.deps.json" afterDir="false" />
@@ -67,6 +65,7 @@
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/DataAccessLayer.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/ref/DataAccessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/ref/DataAccessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/refint/DataAccessLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/Debug/net10.0/refint/DataAccessLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DataAccessLayer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/DataAccessLayer/obj/project.assets.json" afterDir="false" />
@@ -80,20 +79,12 @@
       <change beforePath="$PROJECT_DIR$/Interfaces/bin/Debug/net10.0/Models.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/bin/Debug/net10.0/Models.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/Interfaces.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Interfaces.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Interfaces.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/Interfaces.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/Interfaces.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interfaces/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Interfaces/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/Interfaces/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/Notification.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Models/Notification.cs" afterDir="false" />
@@ -102,19 +93,11 @@
       <change beforePath="$PROJECT_DIR$/Models/bin/Debug/net10.0/Models.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Models/bin/Debug/net10.0/Models.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/Models.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/ref/Models.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/ref/Models.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/Debug/net10.0/refint/Models.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Debug/net10.0/refint/Models.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Models.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Models.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/Models.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/Models.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Models/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Models/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/Models/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/bin/Debug/net10.0/Interfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/bin/Debug/net10.0/Interfaces.dll" afterDir="false" />
@@ -125,20 +108,12 @@
       <change beforePath="$PROJECT_DIR$/NotificationSenders/bin/Debug/net10.0/NotificationSenders.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/bin/Debug/net10.0/NotificationSenders.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.dll" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/NotificationSenders.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/ref/NotificationSenders.dll" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/ref/NotificationSenders.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/refint/NotificationSenders.dll" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/Debug/net10.0/refint/NotificationSenders.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/NotificationSenders.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/NotificationSenders.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/NotificationSenders.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/NotificationSenders.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/NotificationSenders/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/NotificationSenders/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/Program.cs" afterDir="false" />
@@ -148,16 +123,19 @@
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Interfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Interfaces.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Interfaces.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Interfaces.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Models.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Models.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Models.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/Models.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/NotificationSenders.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/NotificationSenders.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/NotificationSenders.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/NotificationSenders.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.deps.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.exe" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.runtimeconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/bin/Debug/net10.0/PresentationLayer.runtimeconfig.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.AssemblyReference.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.CoreCompileInputs.cache" afterDir="false" />
@@ -165,6 +143,8 @@
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.genruntimeconfig.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/PresentationLayer.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/apphost.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/ref/PresentationLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/ref/PresentationLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/refint/PresentationLayer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/Debug/net10.0/refint/PresentationLayer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/PresentationLayer.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/PresentationLayer.csproj.nuget.dgspec.json" afterDir="false" />
@@ -172,7 +152,6 @@
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/PresentationLayer.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/PresentationLayer.csproj.nuget.g.targets" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/project.assets.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PresentationLayer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/PresentationLayer/obj/rider.project.restore.info" afterDir="false" />
     </list>
@@ -214,7 +193,7 @@
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -258,6 +237,10 @@
       <workItem from="1778736952542" duration="10758000" />
       <workItem from="1778759115420" duration="172000" />
       <workItem from="1778818339492" duration="3745000" />
+      <workItem from="1778825011924" duration="3598000" />
+      <workItem from="1778996698319" duration="1164000" />
+      <workItem from="1779013069358" duration="3419000" />
+      <workItem from="1779021961761" duration="1238000" />
     </task>
     <servers />
   </component>
